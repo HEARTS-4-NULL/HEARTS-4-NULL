@@ -1,5 +1,5 @@
 
-Call me Keith / Sylus or you can just call me NULL. I love to do many things such as hanging out with people and drawing. Any pronouns but I prefer They / it. I am fine with interacting, I don't mind it. Partychicken and Eggbu shippers int
+Call me Keith / Sylus or you can just call me NULL. I love to do many things such as hanging out with people and drawing. Any pronouns but I prefer They / it. I am fine with interacting, I don't mind it.
 
 Lithromantic 
 
@@ -7,17 +7,15 @@ Null fictionkin.
 
 C+H , w2I preferred
 
-Profic , Proshipper / Darkshipper , BB , Sh🫶tacon 
+Profic , Proshipper / Darkshipper , lolisho (Block me if your uncomfortable)
 
-Dni: Antis . doubles . Twinkins . BW . Homophobes . Anyone shipped with Poob (except Null) . Follynull shippers
+Dni: Antis . doubles . Twinkins . Homophobes . Anyone shipped with Poob (except Null) . Follynull shippers
 
 (New account since I do not want to associate with those people again.)
 
-Here is my yume list: Poob (Nullsharing) , Sayori (Non-sharing) , Facty (Sharing) , Ragatha (Selective) , Wallter & Soulvester (Void-sharing)
+Here is my yume list: Poob (Vexsharing) , Sayori (Non-sharing) , Facty (Sharing) , Ragatha (Selective) , Wallter & Soulvester (Void-sharing)
 
 Poob is my main f/o. I love my f/os equally:)
-
-Hopefully we can get along .
 
 <img width="2251" height="1437" alt="Untitled943_20261023120637" src="https://github.com/user-attachments/assets/1291751d-dbb4-4618-b99d-fe2b5f1b1d65" />
 
